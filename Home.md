@@ -21,3 +21,11 @@ Read more under [[Benchmarks]]
 ### You use a lot of particular words, what does everything mean?
 
 Check out the [[Glossary]]
+
+### I want to contribute, how should I do this?
+
+Coming soon!
+
+### Are there any video tutorials explaining how to use this package?
+
+Coming soon!
