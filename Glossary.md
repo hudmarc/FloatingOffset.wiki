@@ -1,5 +1,3 @@
-## Glossary
-
 ### OffsetScene
 
 You can think of an offset scene as a normal Unity scene with a particular offset from 0,0,0 represented in 64-bit doubles. The point of this package is to keep all players as close to the centers of their scenes as possible, and it does this using a variety of algorithms and datastructures.
