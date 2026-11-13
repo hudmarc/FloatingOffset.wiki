@@ -16,8 +16,8 @@ At the time of writing, this package is the only open source origin-shifting/wor
 
 ### Is this package fast enough for my game? I want to host my small friend group of 3000 people on one world on my server.
 
-Read more under [Benchmarks]
+Read more under [[Benchmarks]]
 
 ### You use a lot of particular words, what does everything mean?
 
-Check out the [Glossary]
+Check out the [[Glossary]]
