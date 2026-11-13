@@ -1,4 +1,4 @@
-<img width="3584" height="500" src="https://github.com/user-attachments/assets/5b87aa95-7771-4d15-b542-e2f2de8e8794" />
+<img src="https://github.com/user-attachments/assets/5b87aa95-7771-4d15-b542-e2f2de8e8794" />
 
 Welcome to the FloatingOffset wiki!
 
