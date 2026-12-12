@@ -1,4 +1,11 @@
-### *DEBUG*
+
+These benchmarks test how many OffsetViews the system can keep in a correct offset under absolute worst case test conditions (all entities teleporting randomly) in a 4ms frametime budget (same as average-case Unity Physics) so you may actually get significantly better performance in a real game as long as your players are not allowed to constantly teleport long distances.
+
+> Note that these tests *do not* run in the main Unity loop, instead they use mock implementations of the `OffsetView` and the `OffsetManager` with similar performance to that expected if they were unity objects. This means that YMMV in an actual Unity game. You can inspect the benchmark implementations under `MultipleViewsSameClientStressTestCloseTogether` and `MultipleViewsSameClientStressTestSpreadOut`.
+
+Once batching is added in `0.4` you can expect the system to be capable of handling much more OffsetViews while keeping the same frametime budget.
+
+### Tests run in *DEBUG* mode in the Unity editor (worst case baseline)
 0.3 [ea43df0](https://github.com/hudmarc/FloatingOffset/commit/ea43df0f85b5fdb29bcc48ab4e6cdc450181620b)
 
 ```
@@ -47,7 +54,7 @@ request scenes/transfers: 0.444561666666667ms avg
 finalize offset updates: 0.932571666666667ms avg
 ```
 
-### *RELEASE*
+### Tests run in *RELEASE* mode in the Unity Editor. This more closely matches the performance you can expect from a shipped game.
 0.3 [ea43df0](https://github.com/hudmarc/FloatingOffset/commit/ea43df0f85b5fdb29bcc48ab4e6cdc450181620b)
 
 ```
